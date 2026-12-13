@@ -2322,3 +2322,74 @@ html, body {
     visibility: visible !important;
     opacity: 1 !important;
 }
+
+/* CERTIFICATIONS */
+.certification-card {
+    height: 100%;
+    min-height: 245px;
+    position: relative;
+    padding: 28px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.certification-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(99, 91, 255, 0.35);
+    box-shadow: 0 18px 40px rgba(20, 25, 40, 0.08);
+}
+
+.certification-icon {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    color: var(--accent);
+    background: var(--accent-light);
+    border-radius: 11px;
+    font-size: 21px;
+    margin-bottom: 22px;
+}
+
+.certification-year {
+    position: absolute;
+    top: 30px;
+    right: 27px;
+    color: #858b98;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.certification-card h3 {
+    max-width: 90%;
+    color: var(--dark);
+    font-family: var(--heading-font);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 7px;
+}
+
+.certification-issuer {
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.certification-card > p:last-child {
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+@media (max-width: 575.98px) {
+    .certification-card {
+        min-height: auto;
+        padding: 24px;
+    }
+}
